@@ -1,0 +1,27 @@
+# 환경 파일
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# 데이터/캐시
+*.db
+*.faiss
+*.pkl
+data/vectorstore/
+
+# 실행파일
+*.exe
+ngrok.exe
+
+# IDE
+.vscode/
+.idea/
+
+# 기타
+*.log
+.DS_Store
